@@ -1,0 +1,6 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Sag Tailwind explizit, wo es Klassen finden soll */
+@source "../index.html";
+@source "./**/*.{ts,tsx,js,jsx}";
